@@ -30,9 +30,9 @@ docker compose up -d
 .\.venv\Scripts\python.exe -m src.benchmark --repetitions 7
 ```
 
-Les chiffres ne sont pas préremplis : ils dépendent du matériel, des caches et des versions des bases. Une comparaison sérieuse doit conserver les versions, le volume et le nombre de répétitions avec les résultats.
+Les chiffres dépendent du matériel, des caches et des versions des bases. Pour comparer avec les résultats ci-dessous, il faut garder les mêmes versions, le même volume et le même nombre de répétitions.
 
-Le script affiche désormais automatiquement la version de Python, les versions de PostgreSQL et MongoDB, le nombre de processeurs logiques, le volume de données et le nombre de répétitions avant les résultats. Pour une publication, compléter avec le modèle exact du processeur et la mémoire vive de la machine.
+Le script affiche la version de Python, les versions de PostgreSQL et MongoDB, le nombre de processeurs logiques, le volume de données et le nombre de répétitions avant les résultats. Pour une publication, compléter avec le modèle exact du processeur et la mémoire vive de la machine.
 
 ## Résultats mesurés le 25 août 2026
 
